@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "title": "تأجير رافعات ومعدات الرفع 2026",
+    "title": "تأجير رافعات ومعدات الرفع 2027",
     "desc": "متوفر سيزر لفت بمقاسات من 6 إلى 20 مترًا، ومان لفت من 10 إلى 44 مترًا، وروافع شوكية للمصانع والشركات والمشاريع. حلول تأجير مرنة وأسعار مناسبة، وتغطية في جميع أنحاء المملكة.",
     "lang": "ar",
     "noindex": false
@@ -535,7 +535,7 @@
   },
   "article-scissor-vs-boom.html": {
     "title": "الفرق بين مان لفت وسيزر لفت",
-    "desc": "الرفع الرأسي يناسب أعمال السقف حين يمكن الوقوف مباشرة تحت موضع العمل. أما الذراع المفصلية أو التلسكوبية فتساعد على الوصول إلى موقع بعيد أو خلف عائق. ادرس الارتفاع، المدى الأفقي، مساحة المناورة، والأرضية. لا تقارن الأرقام وحدها؛ فارتفاع المنصة يختلف عن ارتفاع العمل حسب الطراز.",
+    "desc": "الرفع الرأسي يناسب أعمال السقف حين يمكن الوقوف مباشرة تحت موضع العمل. أما الذراع المفصلية أو التلسكوبية فتساعد على الوصول إلى موقع بعيد أو خلف عائق. ادرس الارتفاع، المدى الأفقي، مساحة المناورة، والأرضية. لا تقارن الأرقام وحدها؛ فارتفاع المنصة يختلف ع",
     "lang": "ar",
     "noindex": false
   },
@@ -588,7 +588,7 @@
     "noindex": true
   },
   "en-index.html": {
-    "title": "Access & lifting equipment rental 2026",
+    "title": "Access & lifting equipment rental 2027",
     "desc": "Scissor lifts from 6–20 m, boom lifts from 10–44 m, and forklifts for factories, companies and projects. Flexible rental and competitive pricing across Saudi Arabia.",
     "lang": "en",
     "noindex": false
@@ -1123,19 +1123,19 @@
   },
   "en-article-scissor-vs-boom.html": {
     "title": "Boom vs scissor lifts",
-    "desc": "Vertical lifts suit overhead work where the machine can stand below the task. Articulating or telescopic booms provide reach to distant areas or around obstacles. Consider height, horizontal reach, maneuvering space and ground. Platform and working heights differ by model.",
+    "desc": "Vertical lifts suit overhead work where the machine can stand below the task. Articulating or telescopic booms provide reach to distant areas or around obstacles. Consider height, horizontal reach, maneuvering space and ground. Platform and working h",
     "lang": "en",
     "noindex": false
   },
   "en-article-rental-prices.html": {
     "title": "What determines rental prices?",
-    "desc": "Pricing depends on category, size, model, rental period, delivery location and operating conditions. Prepare the site and dates. Ask about transport, additional charges, operating responsibilities, collection and return. Do not rely on a price for a different model.",
+    "desc": "Pricing depends on category, size, model, rental period, delivery location and operating conditions. Prepare the site and dates. Ask about transport, additional charges, operating responsibilities, collection and return. Do not rely on a price for a ",
     "lang": "en",
     "noindex": false
   },
   "en-article-choose-height.html": {
     "title": "How to choose the right lift size",
-    "desc": "Measure the height of the task above ground and check obstacles and horizontal reach. Specify people, tools or material weight, gates and aisle dimensions. Ground capacity and site conditions must suit the machine. The supplier then confirms a model based on its manual and a site assessment.",
+    "desc": "Measure the height of the task above ground and check obstacles and horizontal reach. Specify people, tools or material weight, gates and aisle dimensions. Ground capacity and site conditions must suit the machine. The supplier then confirms a model ",
     "lang": "en",
     "noindex": false
   },
@@ -1174,5 +1174,77 @@
     "desc": "Reconnect to access more pages.",
     "lang": "en",
     "noindex": true
+  },
+  "forklift-3t.html": {
+    "title": "تأجير رافعة شوكية فوركلفت 3 طن",
+    "desc": "تأجير رافعة شوكية فوركلفت 3 طن للمصانع والمستودعات والمشاريع؛ يُؤكد الطراز والحمولة الفعلية والتوفر قبل الحجز.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "forklift-5t.html": {
+    "title": "تأجير رافعة شوكية فوركلفت 5 طن",
+    "desc": "تأجير رافعة شوكية فوركلفت 5 طن للمصانع والمستودعات والمشاريع؛ يُؤكد الطراز والحمولة الفعلية والتوفر قبل الحجز.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "forklift-7t.html": {
+    "title": "تأجير رافعة شوكية فوركلفت 7 طن",
+    "desc": "تأجير رافعة شوكية فوركلفت 7 طن للمصانع والمستودعات والمشاريع؛ يُؤكد الطراز والحمولة الفعلية والتوفر قبل الحجز.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "forklift-10t.html": {
+    "title": "تأجير رافعة شوكية فوركلفت 10 طن",
+    "desc": "تأجير رافعة شوكية فوركلفت 10 طن للمصانع والمستودعات والمشاريع؛ يُؤكد الطراز والحمولة الفعلية والتوفر قبل الحجز.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "forklift-16t.html": {
+    "title": "تأجير رافعة شوكية فوركلفت 16 طن",
+    "desc": "تأجير رافعة شوكية فوركلفت 16 طن للمصانع والمستودعات والمشاريع؛ يُؤكد الطراز والحمولة الفعلية والتوفر قبل الحجز.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "forklift-25t.html": {
+    "title": "تأجير رافعة شوكية فوركلفت 25 طن",
+    "desc": "تأجير رافعة شوكية فوركلفت 25 طن للمصانع والمستودعات والمشاريع؛ يُؤكد الطراز والحمولة الفعلية والتوفر قبل الحجز.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "en-forklift-3t.html": {
+    "title": "Rent Forklift 3 t",
+    "desc": "Explore 3 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-forklift-5t.html": {
+    "title": "Rent Forklift 5 t",
+    "desc": "Explore 5 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-forklift-7t.html": {
+    "title": "Rent Forklift 7 t",
+    "desc": "Explore 7 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-forklift-10t.html": {
+    "title": "Rent Forklift 10 t",
+    "desc": "Explore 10 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-forklift-16t.html": {
+    "title": "Rent Forklift 16 t",
+    "desc": "Explore 16 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-forklift-25t.html": {
+    "title": "Rent Forklift 25 t",
+    "desc": "Explore 25 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
+    "lang": "en",
+    "noindex": false
   }
 }
