@@ -1,0 +1,590 @@
+{
+  "mode": "inline HTML, CSS, JS; placeholder images for logic and geometry checks",
+  "checks": [
+    [
+      "equipment.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          219,
+          241,
+          245
+        ]
+      }
+    ],
+    [
+      "equipment.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          186,
+          186,
+          208
+        ]
+      }
+    ],
+    [
+      "equipment.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "equipment.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "scissor.html",
+      320,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          252,
+          252,
+          252
+        ]
+      }
+    ],
+    [
+      "scissor.html",
+      390,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          186,
+          186,
+          186
+        ]
+      }
+    ],
+    [
+      "scissor.html",
+      768,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "scissor.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "forklift.html",
+      320,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          237,
+          237,
+          237
+        ]
+      }
+    ],
+    [
+      "forklift.html",
+      390,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          200,
+          200,
+          200
+        ]
+      }
+    ],
+    [
+      "forklift.html",
+      768,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "forklift.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "city-riyadh.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          237,
+          259,
+          263
+        ]
+      }
+    ],
+    [
+      "city-riyadh.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          200,
+          200,
+          200
+        ]
+      }
+    ],
+    [
+      "city-riyadh.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          265,
+          265,
+          260
+        ]
+      }
+    ],
+    [
+      "city-riyadh.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "en-equipment.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          219,
+          267,
+          241
+        ]
+      }
+    ],
+    [
+      "en-equipment.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          186,
+          208,
+          186
+        ]
+      }
+    ],
+    [
+      "en-equipment.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "en-equipment.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "en-forklift.html",
+      320,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          248,
+          248,
+          248
+        ]
+      }
+    ],
+    [
+      "en-forklift.html",
+      390,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          186,
+          186,
+          186
+        ]
+      }
+    ],
+    [
+      "en-forklift.html",
+      768,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "en-forklift.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [
+          {
+            "first": false,
+            "last": false
+          }
+        ],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "gallery.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "gallery.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "gallery.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "gallery.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "index.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          219,
+          241,
+          245
+        ]
+      }
+    ],
+    [
+      "index.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          186,
+          186,
+          208
+        ]
+      }
+    ],
+    [
+      "index.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "index.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "order.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "order.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "order.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "order.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "compare.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "compare.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "compare.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "compare.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": []
+      }
+    ],
+    [
+      "forklift-25t.html",
+      320,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          237,
+          237,
+          237
+        ]
+      }
+    ],
+    [
+      "forklift-25t.html",
+      390,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          200,
+          200,
+          200
+        ]
+      }
+    ],
+    [
+      "forklift-25t.html",
+      768,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ],
+    [
+      "forklift-25t.html",
+      1440,
+      {
+        "overflow": false,
+        "table": [],
+        "cards": [
+          260,
+          260,
+          260
+        ]
+      }
+    ]
+  ],
+  "js_errors": []
+}
