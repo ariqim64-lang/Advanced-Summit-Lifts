@@ -20,7 +20,7 @@ body{overflow-wrap:anywhere} header{z-index:60}.wrap{max-width:1360px}.header-in
 /* 2027 revision: existing component geometry and design tokens are retained. */
 .linked-equipment{cursor:pointer;isolation:isolate}
 .linked-equipment .copy{position:static;z-index:auto}
-.linked-equipment .card-details:after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit}
+.detail-card{cursor:pointer}
 .linked-equipment .actions>a:not(.card-details){position:relative;z-index:4}
 .linked-equipment:focus-within{border-color:var(--gold2);outline:2px solid var(--gold2);outline-offset:2px}
 .linked-equipment .actions{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
@@ -51,6 +51,21 @@ body{overflow-wrap:anywhere} header{z-index:60}.wrap{max-width:1360px}.header-in
 .gallery-item .pad p{color:var(--muted);font-size:14px;line-height:1.85;margin-top:6px}
 @media(max-width:600px){.size-table th,.size-table td{padding:10px 5px;font-size:12px;line-height:1.6}.size-table th:first-child,.size-table td:first-child{width:19%}.size-table th:last-child,.size-table td:last-child{width:23%}.size-table th:nth-child(2){width:31%}.size-table th:nth-child(3){width:27%}.size-table th:last-child{white-space:normal}.premium-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.premium-stat{padding:17px 6px 14px;border-radius:14px}.premium-stat>svg{width:26px;height:26px}.premium-stat .stat-number{font-size:clamp(25px,8vw,42px)}.premium-stat h3{font-size:13px}.premium-stat p{font-size:10px;line-height:1.7}.socials{max-width:320px}.linked-equipment .actions .btn{font-size:11px;padding-inline:7px;min-height:34px}}
 @media(prefers-reduced-motion:reduce){.quality-glint{animation:none}.social-icon{transition:none}}
-.linked-equipment .card-details{position:static;overflow:visible}
+.linked-equipment .card-details{position:relative;overflow:visible}
 @media(max-width:600px){.linked-equipment .actions{gap:3px}.linked-equipment .actions .btn{padding-inline:5px;font-size:10px;gap:3px;min-height:34px}.linked-equipment .wa-action svg{width:12px;height:12px}}
 @media(max-width:360px){.linked-equipment .actions .btn{padding-inline:4px;font-size:10px}.linked-equipment .wa-action svg{display:none}}
+
+/* Targeted comparison and location-link refinements. */
+#comparison{min-width:0;max-width:100%}
+#comparison .table-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+#comparison table{table-layout:fixed;min-width:0;width:100%}
+#comparison th,#comparison td{white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none;vertical-align:middle}
+#comparison thead th:first-child{width:28%}
+#comparison tbody th{font-weight:400;color:var(--text);background:var(--surface)}
+#comparison thead th:nth-child(2),#comparison thead th:nth-child(3){width:36%}
+.map-location-link{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.map-location-link svg{width:25px;height:25px;flex:0 0 25px;color:var(--gold);filter:drop-shadow(0 0 5px #e7a54455);transition:transform .25s ease,filter .25s ease}
+.map-location-link:hover svg,.map-location-link:focus-visible svg{transform:translateY(-2px);filter:drop-shadow(0 0 9px #e7a54499)}
+@media(max-width:600px){#comparison th,#comparison td{font-size:12px;padding:10px 6px;line-height:1.65}#comparison thead th:first-child{width:31%}#comparison thead th:nth-child(2),#comparison thead th:nth-child(3){width:34.5%}}
+@media(max-width:360px){#comparison table{min-width:290px}}
+@media(prefers-reduced-motion:reduce){.map-location-link svg{transition:none}}
