@@ -11,6 +11,61 @@ $$('.nav-expand').forEach(b=>b.addEventListener('click',()=>{const panel=b.close
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(drawer.classList.contains('open'))closeDrawer();$$('#nav .submenu').forEach(p=>{p.hidden=true;const b=p.parentElement.querySelector('.nav-expand');b.setAttribute('aria-expanded','false');b.textContent='⌄'})}if(e.key==='Tab'&&drawer.classList.contains('open')){const focusable=$$('a,button',drawer).filter(el=>el.getClientRects().length);if(e.shiftKey&&document.activeElement===focusable[0]){e.preventDefault();focusable.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===focusable.at(-1)){e.preventDefault();focusable[0].focus()}}});
 document.addEventListener('click',e=>{if(!e.target.closest('#nav .nav-group'))$$('#nav .submenu').forEach(p=>{p.hidden=true;const b=p.parentElement.querySelector('.nav-expand');b.setAttribute('aria-expanded','false');b.textContent='⌄'})});
 $('.up').addEventListener('click',()=>window.scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
+// A city is carried only in the links of the current visit, never stored globally.
+const cityNames={riyadh:['الرياض','Riyadh'],jeddah:['جدة','Jeddah'],dammam:['الدمام','Dammam'],makkah:['مكة المكرمة','Makkah'],tabuk:['تبوك','Tabuk'],jazan:['جازان','Jazan'],abha:['أبها','Abha'],yanbu:['ينبع','Yanbu'],rabigh:['رابغ','Rabigh']};
+const cityQuery=new URLSearchParams(location.search).get('city');
+const cityFromPath=location.pathname.match(/(?:^|\/)\s*(?:en-)?city-([a-z]+)(?:-(?:scissor|boom|forklift|scissor-platform|articulating-boom))?\.html$/);
+const cityPair=Object.values(cityNames).find(pair=>pair.includes(cityQuery))||(cityFromPath&&cityNames[cityFromPath[1]]);
+if(cityPair){
+ const city=cityPair[en?1:0], main=$('main');
+ const equipmentPath=/^(?:en-)?(?:scissor-platform|articulating-boom|scissor|boom|forklift)(?:-\d+(?:m|t))?\.html$/;
+ $$('a[href]',main).forEach(a=>{
+  const href=a.getAttribute('href');
+  if(href.startsWith('https://wa.me/966549498219?')){
+   const u=new URL(href),message=u.searchParams.get('text');
+   if(message&&!cityPair.some(name=>message.includes(name))){u.searchParams.set('text',message+'\n'+tr('المدينة: ','City: ')+city);a.href=u.href;}
+  }else{
+   const u=new URL(href,location.href),file=u.pathname.split('/').pop();
+   if(u.origin===location.origin&&(equipmentPath.test(file)||/^(?:en-)?order\.html$/.test(file))){u.searchParams.set('city',city);a.href=u.href;}
+  }
+ });
+ $$('.equipment-card',main).forEach(card=>{
+  const details=$('a.card-details',card),heading=$('h3',card);if(!details||!heading)return;
+  const file=new URL(details.href,location.href).pathname.split('/').pop();
+  if(equipmentPath.test(file)&&/-\d+(?:m|t)\.html$/.test(file))heading.textContent+=tr(' في ',' in ')+city;
+ });
+ // Keep city context when the visitor switches language on an equipment page.
+ if(equipmentPath.test(location.pathname.split('/').pop())) $$('a.lang[href]').forEach(a=>{
+  const raw=a.getAttribute('href');if(!raw)return;
+  const u=new URL(raw,location.href);u.searchParams.set('city',cityPair[en?0:1]);a.href=u.href;
+ });
+}
+// Every company WhatsApp action reflects its own card or the current page.
+const pageFile=location.pathname.split('/').pop()||'index.html';
+const equipmentMatch=pageFile.match(/^(?:en-)?(scissor-platform|articulating-boom|scissor|boom|forklift)(?:-(\d+)(?:m|t))?\.html$/);
+const serviceMatch=pageFile.match(/^(?:en-)?city-[a-z]+-(scissor-platform|articulating-boom|scissor|boom|forklift)\.html$/);
+const originalWhatsApp=new WeakMap();
+function refreshWhatsApp(){
+ const params=new URLSearchParams(location.search),quote=$('#quote-form');
+ const currentType=quote?$('#type').value:(equipmentMatch?.[1]||serviceMatch?.[1]);
+ const currentSize=quote?$('#size').value:equipmentMatch?.[2];
+ const currentCity=quote?$('#city').value:(cityPair?cityPair[en?1:0]:'');
+ $$('a[href^="https://wa.me/966549498219"]').forEach(a=>{
+  if(!originalWhatsApp.has(a))originalWhatsApp.set(a,a.href);
+  const card=a.closest('.equipment-card'),order=card&&$$('a[href]',card).find(link=>/order\.html\?/.test(link.getAttribute('href')));
+  const cardParams=order?new URL(order.href,location.href).searchParams:null;
+  const type=catalog.types.find(t=>t.id===(cardParams?.get('type')||currentType));
+  const size=cardParams?.get('size')||currentSize,city=cardParams?.get('city')||currentCity;
+  if(!type&&!city){a.href=originalWhatsApp.get(a);return;}
+  const lines=[tr('السلام عليكم ورحمة الله وبركاته،','Hello,'),tr('تواصلت معكم عبر الموقع الإلكتروني لمؤسسة رافعات القمة المتقدمة، وأرغب في الاستفسار عن ','I am contacting you through the Advanced Summit Lifts Establishment website to inquire about ')+(type?tr('تأجير ','renting ')+type[lang]:tr('خدمات تأجير معدات الرفع والنقل والمناولة','lifting and material handling equipment rental'))+'.'];
+  if(type&&size&&type.sizes.map(String).includes(String(size)))lines.push((type.id==='forklift'?tr('الحمولة المطلوبة: ','Requested capacity: '):tr('المقاس المطلوب: ','Requested size: '))+size+' '+(en?type.unitEn:type.unitAr)+'.');
+  if(city)lines.push(tr('المدينة: ','City: ')+city);
+  lines.push(tr('أرجو التكرم بتزويدي بتفاصيل الأسعار والتوفر وخيارات التأجير وإمكانية التوصيل إلى موقع المشروع.','I would appreciate details about availability, rental rates, flexible rental periods and delivery to the project site.'),tr('شاكرين لكم حسن تعاونكم، ونتطلع إلى التعامل معكم.','Thank you for your assistance. I look forward to working with you.'));
+  a.href=wa(lines.join('\n'));
+ });
+}
+queueMicrotask(refreshWhatsApp);
+const quoteForLinks=$('#quote-form');if(quoteForLinks){quoteForLinks.addEventListener('input',refreshWhatsApp);quoteForLinks.addEventListener('change',refreshWhatsApp);}
 // Every detail card uses its existing details link; other controls remain independent.
 const detailLinks=new Map();
 $$('main article').forEach(card=>{const link=$$('a[href]',card).find(a=>['التفاصيل','عرض التفاصيل','Details','View details','Explore'].includes(a.textContent.trim()));if(link){detailLinks.set(card,link);card.classList.add('detail-card')}});

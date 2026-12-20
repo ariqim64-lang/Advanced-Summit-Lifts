@@ -69,3 +69,16 @@ body{overflow-wrap:anywhere} header{z-index:60}.wrap{max-width:1360px}.header-in
 @media(max-width:600px){#comparison th,#comparison td{font-size:12px;padding:10px 6px;line-height:1.65}#comparison thead th:first-child{width:31%}#comparison thead th:nth-child(2),#comparison thead th:nth-child(3){width:34.5%}}
 @media(max-width:360px){#comparison table{min-width:290px}}
 @media(prefers-reduced-motion:reduce){.map-location-link svg{transition:none}}
+/* Four featured cities and videos, while preserving the existing mobile layout. */
+@media (min-width: 720px) {
+  .tile-grid[data-home-four="true"], .video-grid[data-home-four="true"] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) {
+  .tile-grid[data-home-four="true"], .video-grid[data-home-four="true"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: none;
+  }
+}

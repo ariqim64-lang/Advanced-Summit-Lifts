@@ -1246,5 +1246,557 @@
     "desc": "Explore 25 t forklift rental for industrial and warehouse material handling. Confirm the model, load chart and availability before booking.",
     "lang": "en",
     "noindex": false
+  },
+  "scissor-platform.html": {
+    "title": "تأجير رافعات مقصية",
+    "desc": "خيارات تأجير رافعات مقصية لخدمة الرفع الرأسي وأعمال الأسقف والإنارة والتشطيبات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-6m.html": {
+    "title": "تأجير رافعات مقصية 6 متر",
+    "desc": "اطلب رافعات مقصية 6 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-8m.html": {
+    "title": "تأجير رافعات مقصية 8 متر",
+    "desc": "اطلب رافعات مقصية 8 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-10m.html": {
+    "title": "تأجير رافعات مقصية 10 متر",
+    "desc": "اطلب رافعات مقصية 10 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-12m.html": {
+    "title": "تأجير رافعات مقصية 12 متر",
+    "desc": "اطلب رافعات مقصية 12 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-14m.html": {
+    "title": "تأجير رافعات مقصية 14 متر",
+    "desc": "اطلب رافعات مقصية 14 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-16m.html": {
+    "title": "تأجير رافعات مقصية 16 متر",
+    "desc": "اطلب رافعات مقصية 16 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-18m.html": {
+    "title": "تأجير رافعات مقصية 18 متر",
+    "desc": "اطلب رافعات مقصية 18 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "scissor-platform-20m.html": {
+    "title": "تأجير رافعات مقصية 20 متر",
+    "desc": "اطلب رافعات مقصية 20 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "en-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift)",
+    "desc": "Rental for vertical access, ceilings, lighting and fit-out.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-6m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 6 m",
+    "desc": "Request a 6 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-8m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 8 m",
+    "desc": "Request a 8 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-10m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 10 m",
+    "desc": "Request a 10 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-12m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 12 m",
+    "desc": "Request a 12 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-14m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 14 m",
+    "desc": "Request a 14 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-16m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 16 m",
+    "desc": "Request a 16 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-18m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 18 m",
+    "desc": "Request a 18 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-scissor-platform-20m.html": {
+    "title": "Rent Scissor platforms (scissor lift) 20 m",
+    "desc": "Request a 20 m Scissor platforms (scissor lift) for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "articulating-boom.html": {
+    "title": "تأجير بوم ليفت",
+    "desc": "خيارات تأجير بوم ليفت لخدمة الوصول إلى الواجهات والارتفاعات ومناطق العمل حول العوائق.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-10m.html": {
+    "title": "تأجير بوم ليفت 10 متر",
+    "desc": "اطلب بوم ليفت 10 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-12m.html": {
+    "title": "تأجير بوم ليفت 12 متر",
+    "desc": "اطلب بوم ليفت 12 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-14m.html": {
+    "title": "تأجير بوم ليفت 14 متر",
+    "desc": "اطلب بوم ليفت 14 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-16m.html": {
+    "title": "تأجير بوم ليفت 16 متر",
+    "desc": "اطلب بوم ليفت 16 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-18m.html": {
+    "title": "تأجير بوم ليفت 18 متر",
+    "desc": "اطلب بوم ليفت 18 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-20m.html": {
+    "title": "تأجير بوم ليفت 20 متر",
+    "desc": "اطلب بوم ليفت 20 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-22m.html": {
+    "title": "تأجير بوم ليفت 22 متر",
+    "desc": "اطلب بوم ليفت 22 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-24m.html": {
+    "title": "تأجير بوم ليفت 24 متر",
+    "desc": "اطلب بوم ليفت 24 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-26m.html": {
+    "title": "تأجير بوم ليفت 26 متر",
+    "desc": "اطلب بوم ليفت 26 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-28m.html": {
+    "title": "تأجير بوم ليفت 28 متر",
+    "desc": "اطلب بوم ليفت 28 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-30m.html": {
+    "title": "تأجير بوم ليفت 30 متر",
+    "desc": "اطلب بوم ليفت 30 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-32m.html": {
+    "title": "تأجير بوم ليفت 32 متر",
+    "desc": "اطلب بوم ليفت 32 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-34m.html": {
+    "title": "تأجير بوم ليفت 34 متر",
+    "desc": "اطلب بوم ليفت 34 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-36m.html": {
+    "title": "تأجير بوم ليفت 36 متر",
+    "desc": "اطلب بوم ليفت 36 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-38m.html": {
+    "title": "تأجير بوم ليفت 38 متر",
+    "desc": "اطلب بوم ليفت 38 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-40m.html": {
+    "title": "تأجير بوم ليفت 40 متر",
+    "desc": "اطلب بوم ليفت 40 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-42m.html": {
+    "title": "تأجير بوم ليفت 42 متر",
+    "desc": "اطلب بوم ليفت 42 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "articulating-boom-44m.html": {
+    "title": "تأجير بوم ليفت 44 متر",
+    "desc": "اطلب بوم ليفت 44 متر لتلبية احتياجات الرفع؛ تأكيد المواصفات والتوفر قبل التعاقد.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "en-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift)",
+    "desc": "Rental for façades, elevated work and access around obstacles.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-10m.html": {
+    "title": "Rent Boom lifts (man lift) 10 m",
+    "desc": "Request a 10 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-12m.html": {
+    "title": "Rent Boom lifts (man lift) 12 m",
+    "desc": "Request a 12 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-14m.html": {
+    "title": "Rent Boom lifts (man lift) 14 m",
+    "desc": "Request a 14 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-16m.html": {
+    "title": "Rent Boom lifts (man lift) 16 m",
+    "desc": "Request a 16 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-18m.html": {
+    "title": "Rent Boom lifts (man lift) 18 m",
+    "desc": "Request a 18 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-20m.html": {
+    "title": "Rent Boom lifts (man lift) 20 m",
+    "desc": "Request a 20 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-22m.html": {
+    "title": "Rent Boom lifts (man lift) 22 m",
+    "desc": "Request a 22 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-24m.html": {
+    "title": "Rent Boom lifts (man lift) 24 m",
+    "desc": "Request a 24 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-26m.html": {
+    "title": "Rent Boom lifts (man lift) 26 m",
+    "desc": "Request a 26 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-28m.html": {
+    "title": "Rent Boom lifts (man lift) 28 m",
+    "desc": "Request a 28 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-30m.html": {
+    "title": "Rent Boom lifts (man lift) 30 m",
+    "desc": "Request a 30 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-32m.html": {
+    "title": "Rent Boom lifts (man lift) 32 m",
+    "desc": "Request a 32 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-34m.html": {
+    "title": "Rent Boom lifts (man lift) 34 m",
+    "desc": "Request a 34 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-36m.html": {
+    "title": "Rent Boom lifts (man lift) 36 m",
+    "desc": "Request a 36 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-38m.html": {
+    "title": "Rent Boom lifts (man lift) 38 m",
+    "desc": "Request a 38 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-40m.html": {
+    "title": "Rent Boom lifts (man lift) 40 m",
+    "desc": "Request a 40 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-42m.html": {
+    "title": "Rent Boom lifts (man lift) 42 m",
+    "desc": "Request a 42 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-articulating-boom-44m.html": {
+    "title": "Rent Boom lifts (man lift) 44 m",
+    "desc": "Request a 44 m Boom lifts (man lift) / boom lift for access requirements; confirm model and availability before booking.",
+    "lang": "en",
+    "noindex": false
+  },
+  "city-riyadh-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في الرياض",
+    "desc": "خدمة رافعات مقصية في الرياض للمشاريع المرتبطة بـالأبراج والمجمعات التجارية وأعمال التشطيبات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-riyadh-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في الرياض",
+    "desc": "خدمة بوم ليفت في الرياض للمشاريع المرتبطة بـالأبراج والمجمعات التجارية وأعمال التشطيبات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-jeddah-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في جدة",
+    "desc": "خدمة رافعات مقصية في جدة للمشاريع المرتبطة بـالمستودعات والخدمات اللوجستية وأعمال الصيانة.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-jeddah-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في جدة",
+    "desc": "خدمة بوم ليفت في جدة للمشاريع المرتبطة بـالمستودعات والخدمات اللوجستية وأعمال الصيانة.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-dammam-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في الدمام",
+    "desc": "خدمة رافعات مقصية في الدمام للمشاريع المرتبطة بـالمنشآت الصناعية والمصانع والخدمات اللوجستية.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-dammam-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في الدمام",
+    "desc": "خدمة بوم ليفت في الدمام للمشاريع المرتبطة بـالمنشآت الصناعية والمصانع والخدمات اللوجستية.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-makkah-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في مكة المكرمة",
+    "desc": "خدمة رافعات مقصية في مكة المكرمة للمشاريع المرتبطة بـالفنادق والمرافق التجارية وأعمال الواجهات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-makkah-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في مكة المكرمة",
+    "desc": "خدمة بوم ليفت في مكة المكرمة للمشاريع المرتبطة بـالفنادق والمرافق التجارية وأعمال الواجهات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-tabuk-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في تبوك",
+    "desc": "خدمة رافعات مقصية في تبوك للمشاريع المرتبطة بـالمشاريع التنموية والبنية التحتية وأعمال التركيب.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-tabuk-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في تبوك",
+    "desc": "خدمة بوم ليفت في تبوك للمشاريع المرتبطة بـالمشاريع التنموية والبنية التحتية وأعمال التركيب.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-jazan-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في جازان",
+    "desc": "خدمة رافعات مقصية في جازان للمشاريع المرتبطة بـالمرافق الصناعية ومناطق الإنتاج.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-jazan-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في جازان",
+    "desc": "خدمة بوم ليفت في جازان للمشاريع المرتبطة بـالمرافق الصناعية ومناطق الإنتاج.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-abha-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في أبها",
+    "desc": "خدمة رافعات مقصية في أبها للمشاريع المرتبطة بـالمرافق السياحية والمجمعات التجارية.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-abha-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في أبها",
+    "desc": "خدمة بوم ليفت في أبها للمشاريع المرتبطة بـالمرافق السياحية والمجمعات التجارية.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-yanbu-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في ينبع",
+    "desc": "خدمة رافعات مقصية في ينبع للمشاريع المرتبطة بـالصيانة الصناعية والتجهيزات الفنية.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-yanbu-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في ينبع",
+    "desc": "خدمة بوم ليفت في ينبع للمشاريع المرتبطة بـالصيانة الصناعية والتجهيزات الفنية.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-rabigh-scissor-platform.html": {
+    "title": "تأجير رافعات مقصية في رابغ",
+    "desc": "خدمة رافعات مقصية في رابغ للمشاريع المرتبطة بـالتوسعات الصناعية وأعمال الهياكل والتجهيزات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "city-rabigh-articulating-boom.html": {
+    "title": "تأجير بوم ليفت في رابغ",
+    "desc": "خدمة بوم ليفت في رابغ للمشاريع المرتبطة بـالتوسعات الصناعية وأعمال الهياكل والتجهيزات.",
+    "lang": "ar",
+    "noindex": false
+  },
+  "en-city-riyadh-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Riyadh",
+    "desc": "Rental in Riyadh for towers, commercial complexes and fit-out work.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-riyadh-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Riyadh",
+    "desc": "Rental in Riyadh for towers, commercial complexes and fit-out work.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-jeddah-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Jeddah",
+    "desc": "Rental in Jeddah for warehouses, logistics and maintenance.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-jeddah-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Jeddah",
+    "desc": "Rental in Jeddah for warehouses, logistics and maintenance.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-dammam-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Dammam",
+    "desc": "Rental in Dammam for industrial facilities, factories and logistics.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-dammam-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Dammam",
+    "desc": "Rental in Dammam for industrial facilities, factories and logistics.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-makkah-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Makkah",
+    "desc": "Rental in Makkah for hotels, commercial facilities and façade work.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-makkah-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Makkah",
+    "desc": "Rental in Makkah for hotels, commercial facilities and façade work.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-tabuk-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Tabuk",
+    "desc": "Rental in Tabuk for development, infrastructure and installation.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-tabuk-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Tabuk",
+    "desc": "Rental in Tabuk for development, infrastructure and installation.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-jazan-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Jazan",
+    "desc": "Rental in Jazan for industrial facilities and production areas.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-jazan-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Jazan",
+    "desc": "Rental in Jazan for industrial facilities and production areas.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-abha-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Abha",
+    "desc": "Rental in Abha for tourism facilities and commercial complexes.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-abha-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Abha",
+    "desc": "Rental in Abha for tourism facilities and commercial complexes.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-yanbu-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Yanbu",
+    "desc": "Rental in Yanbu for industrial maintenance and technical installations.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-yanbu-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Yanbu",
+    "desc": "Rental in Yanbu for industrial maintenance and technical installations.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-rabigh-scissor-platform.html": {
+    "title": "Rent Scissor platforms (scissor lift) in Rabigh",
+    "desc": "Rental in Rabigh for industrial expansion, structures and equipment installation.",
+    "lang": "en",
+    "noindex": false
+  },
+  "en-city-rabigh-articulating-boom.html": {
+    "title": "Rent Boom lifts (man lift) in Rabigh",
+    "desc": "Rental in Rabigh for industrial expansion, structures and equipment installation.",
+    "lang": "en",
+    "noindex": false
   }
 }
