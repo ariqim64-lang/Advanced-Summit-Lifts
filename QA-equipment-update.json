@@ -1,0 +1,891 @@
+{
+  "functional_checks": 2065,
+  "layouts": [
+    {
+      "page": "index.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "equipment.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "city-makkah.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-platform.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "articulating-boom.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "scissor-18m.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "compare.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "gallery.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "order.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 768,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-index.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-equipment.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-city-makkah.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-platform.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-articulating-boom.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-scissor-18m.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-compare.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-gallery.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "page": "en-order.html",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "index-390.png",
+    "equipment-390.png",
+    "scissor-platform-390.png",
+    "index-1440.png",
+    "equipment-1440.png",
+    "scissor-platform-1440.png"
+  ],
+  "additional_checks": [
+    "language switch preserves translated city",
+    "main equipment menu retains generic entry",
+    "home city and video sections four cards",
+    "fourth video player activation",
+    "all images decode on replaced-image and new equipment pages"
+  ],
+  "static": {
+    "html_pages": 300,
+    "missing_local_paths": 0,
+    "duplicate_ids": 0,
+    "search_metadata_matches": true
+  }
+}
