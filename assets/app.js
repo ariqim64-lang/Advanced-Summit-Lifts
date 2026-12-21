@@ -78,7 +78,7 @@ const lightbox=$('#lightbox'),lightImg=$('img',lightbox),lightCap=$('p',lightbox
 $$('[data-gallery-filter]').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.galleryFilter;let n=0;$$('[data-gallery-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});$$('.gallery-item').forEach(x=>{x.hidden=!(f==='all'||x.dataset.kind===f||x.dataset.bg===f);if(!x.hidden)n++});$('#gallery-empty').hidden=n!==0}));
 $$('.video-play').forEach(b=>b.addEventListener('click',()=>{const frame=b.parentElement,iframe=$('iframe',frame);iframe.src=iframe.dataset.src+'?autoplay=1&rel=0';frame.classList.add('playing');b.hidden=true}));
 const search=$('#site-search'),results=$('#search-results'),sd=$('#search-dialog');
-function normalize(s){return s.toLowerCase().replace(/[أإآ]/g,'ا').replace(/[ى]/g,'ي').replace(/ة/g,'ه').replace(/[ً-ْ]/g,'').replace(/ليفت/g,'لفت').replace(/(بوم|مان|سيزر)\s*لفت/g,'$1لفت').replace(/(?:رافعه|رافعات|روافع)\s+شوكيه/g,'رافعهشوكيه').replace(/(?:رافعه|رافعات|روافع)\s+مقصيه/g,'رافعهمقصيه').replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).trim()}
+function normalize(s){return s.toLowerCase().replace(/[أإآ]/g,'ا').replace(/[ى]/g,'ي').replace(/ة/g,'ه').replace(/[ً-ْ]/g,'').replace(/ليفت/g,'لفت').replace(/(بوم|مان|سيزر)\s*لي?/g,'$1ل').replace(/(?:رافعه|رافعات|روافع)\s+شوكيه/g,'رافعهشوكيه').replace(/(?:رافعه|رافعات|روافع)\s+مقصيه/g,'رافعهمقصيه').replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).trim()}
 const searchAliases=[
  {pattern:/بوم\s*ل(?:ي)?فت/g, names:['بوم ليفت','بومليفت']},
  {pattern:/مان\s*ل(?:ي)?فت/g, names:['مان ليفت','مانليفت']},
